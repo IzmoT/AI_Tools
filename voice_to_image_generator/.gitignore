@@ -1,0 +1,24 @@
+Python cache and compiled files
+
+pycache/
+*.pyc
+
+Virtual environments
+
+venv/
+env/
+.venv/
+
+Environment variables (API Keys)
+
+.env
+
+OS specific files
+
+.DS_Store
+Thumbs.db
+
+Generated files (audio recordings and images)
+
+temp_audio.wav
+generated_image.png

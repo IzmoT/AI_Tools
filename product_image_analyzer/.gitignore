@@ -1,0 +1,31 @@
+Python cache and compiled files
+
+pycache/
+*.pyc
+
+Virtual environments
+
+venv/
+env/
+.venv/
+
+Environment variables (API Keys)
+
+.env
+
+OS specific files
+
+.DS_Store
+Thumbs.db
+
+Optional: Prevent test images from being uploaded
+
+Uncomment lines below if you don't want images in the repo
+
+.jpg
+
+.jpeg
+
+.png
+
+.webp

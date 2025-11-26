@@ -1,0 +1,29 @@
+Python cache and compiled files
+
+pycache/
+*.pyc
+
+Virtual environments
+
+venv/
+env/
+.venv/
+
+Environment variables (API Keys)
+
+.env
+
+OS specific files
+
+.DS_Store
+Thumbs.db
+
+VS Code settings
+
+.vscode/
+
+Output files (prevent accidental commit of generated reports)
+
+*.txt
+!requirements.txt
+*.log

@@ -1,0 +1,38 @@
+Python cache and compiled files
+
+pycache/
+*.pyc
+
+Virtual environments
+
+venv/
+env/
+.venv/
+
+Environment variables & Secrets (CRITICAL)
+
+.env
+.streamlit/secrets.toml
+
+Streamlit specific
+
+.streamlit/
+
+OS specific files
+
+.DS_Store
+Thumbs.db
+
+VS Code & IDE settings
+
+.vscode/
+.idea/
+
+Local Vector Stores (if you decide to save FAISS index to disk later)
+
+faiss_index/
+vectorstore/
+
+Local test documents (PDFs)
+
+*.pdf
