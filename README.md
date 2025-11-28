@@ -6,7 +6,7 @@ The projects range from command-line productivity utilities to full-stack web ap
 
 ## **🚀 Featured Project**
 
-### [**Smart Document Assistant (RAG)**](https://www.google.com/search?q=./rag_document_assistant.py)
+### [**Smart Document Assistant (RAG)**](https://github.com/IzmoT/AI_Tools/tree/main/rag_document_assistant)
 
 **Tech Stack:** Python Streamlit LangChain OpenAI FAISS
 
